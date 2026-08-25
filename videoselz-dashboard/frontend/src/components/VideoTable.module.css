@@ -1,0 +1,136 @@
+.tableWrap {
+  width: 100%;
+  overflow-x: auto; /* table scrolls horizontally on small screens */
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table thead th {
+  text-align: left;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  padding: 0 1rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.right {
+  text-align: right;
+}
+
+.rateCol {
+  width: 12rem;
+}
+
+.table tbody td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background: var(--surface-muted);
+}
+
+.videoTitle {
+  display: block;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.videoUrl {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.videoUrl:hover {
+  color: var(--brand);
+  text-decoration: underline;
+}
+
+.productName {
+  display: block;
+  color: var(--ink-soft);
+}
+
+.productPrice {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.num {
+  text-align: right;
+  font-weight: 600;
+}
+
+/* Conversion-rate cell: number + a proportional green bar. */
+.rateCell {
+  min-width: 11rem;
+}
+
+.rateInner {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.rateValue {
+  font-weight: 700;
+  color: var(--ink);
+  min-width: 3.2rem;
+}
+
+.rateTrack {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-muted);
+  overflow: hidden;
+}
+
+.rateBar {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #34d399, var(--c-cart));
+  transition: width 0.4s ease;
+}
+
+/* Loading skeleton */
+.skeletonRow td {
+  padding: 0.95rem 1rem;
+}
+
+.skeleton {
+  display: block;
+  height: 14px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #eef1f6 25%, #e2e7f0 37%, #eef1f6 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
