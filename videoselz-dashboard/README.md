@@ -2,27 +2,7 @@
 
 A full-stack dashboard that e-commerce merchants use to track how their **shoppable videos** convert views into add-to-cart actions. It ingests engagement events (like inbound webhook traffic), aggregates them per video, and visualises the funnel — **views → clicks → add-to-cart** — in a clean, responsive React UI.
 
-> Take-home project for the Full Stack Developer role at Videoselz (Aug 2026).
-
 ---
-
-## 📹 Submission links
-
-> **Fill these in before you submit.**
-
-- **YouTube pitch (30s, unlisted):** `<ADD LINK>`
-- **Technical walkthrough (Loom, 3–5 min):** `<ADD LINK>`
-- **AI prompting log:** [`AI_PROMPTING.md`](./AI_PROMPTING.md)
-
-### Other public repositories
-
-> Add links to your other open-source / personal work here (required by the brief).
-
-- `<ADD LINK>`
-- `<ADD LINK>`
-
----
-
 ## Tech stack
 
 | Layer      | Choice                                   | Why                                                             |
