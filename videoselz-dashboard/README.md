@@ -6,6 +6,11 @@ A full-stack dashboard that e-commerce merchants use to track how their **shoppa
 ## Video Link 
 Loom video link : https://drive.google.com/file/d/1tMY_xByFcdYu6RngCengI7ThC7oJ0Pwm/view?usp=sharing
 ---
+## Video Link 
+Youtube link:- 
+https://youtu.be/PBq-kJfXVpE
+
+---
 ## Tech stack
 
 | Layer      | Choice                                   | Why                                                             |
