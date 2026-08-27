@@ -3,6 +3,9 @@
 A full-stack dashboard that e-commerce merchants use to track how their **shoppable videos** convert views into add-to-cart actions. It ingests engagement events (like inbound webhook traffic), aggregates them per video, and visualises the funnel — **views → clicks → add-to-cart** — in a clean, responsive React UI.
 
 ---
+## Video Link 
+Loom video link : https://drive.google.com/file/d/1tMY_xByFcdYu6RngCengI7ThC7oJ0Pwm/view?usp=sharing
+---
 ## Tech stack
 
 | Layer      | Choice                                   | Why                                                             |
